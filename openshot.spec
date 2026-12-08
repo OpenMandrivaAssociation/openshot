@@ -3,7 +3,7 @@
 #empty debug package
 %define debug_package	%{nil}
 Name:		openshot
-Version:	4.1.1
+Version:	4.3.0
 Release:	1
 Summary:	Simple and Powerful video editor
 Group:		Video
@@ -24,7 +24,7 @@ Requires:	python-qt6-devel
 Requires:	python-qt6-statemachine
 Requires:	python%{pyver}dist(defusedxml)
 Requires:	python%{pyver}dist(requests)
-Requires:	python-libopenshot >= 1.1.0
+Requires:	python-libopenshot >= 1.3.0
 
 %description
 OpenShot Video Editor is a free, open-source, non-linear video editor, based on
